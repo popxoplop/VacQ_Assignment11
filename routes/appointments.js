@@ -15,4 +15,4 @@ router.route('/:id')
     .delete(protect, authorize('admin','user'), deleteAppointment);
 
 
-module.exports = router;x
+module.exports = router;
